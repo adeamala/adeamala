@@ -1,6 +1,6 @@
 ### Hi, I'm Ade Amala 👋
 
-**Full-Stack & Flutter Developer** with 4+ years of building web and mobile apps end to end — from requirements and UI/UX design to production.
+**Full-Stack & Flutter Developer** with 5 years of building web and mobile apps end to end — from requirements and UI/UX design to production.
 Based in Indonesia (UTC+7) and **open to remote full-time and contract roles**.
 
 - 🛠️ **Core stack:** TypeScript · Next.js · React · NestJS · Flutter · PostgreSQL · Docker
