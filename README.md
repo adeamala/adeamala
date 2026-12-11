@@ -14,6 +14,7 @@ Based in Indonesia (UTC+7), working with full-time and contract teams.
 | [Quran Hayati](https://adeamala.my.id/karya/quran-hayati) | Qur'an memorisation with speech-recognition feedback (client) | Flutter · Laravel · FastAPI · Whisper |
 | [Nalartika](https://adeamala.my.id/karya/nalartika) | Block-coding learning game in a 3D world (client) | Next.js · NestJS · Babylon.js · Flutter |
 | [Kertajati Aerospace Park](https://adeamala.my.id/karya/kertajati-aerospace-park) | Bilingual corporate site with an interactive masterplan and CMS (client) | Next.js · TypeScript · PostgreSQL · Prisma |
+| [CB Indonesia](https://adeamala.my.id/karya/cb-indonesia) | Community platform for classic Honda CB clubs: web, CMS and Android app (client, in progress) | NestJS · Next.js · Flutter · PostgreSQL |
 | [Learn](https://learn.adeamala.my.id) | 315-lesson software engineering platform with an LLM-assisted CMS | Next.js · Payload CMS · PostgreSQL |
 
 📁 Portfolio & case studies: **[adeamala.my.id](https://adeamala.my.id)** · 💼 [LinkedIn](https://www.linkedin.com/in/adeamala737) · ✉️ adeamala737@gmail.com
